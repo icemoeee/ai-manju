@@ -1,0 +1,49 @@
+# Keep the public knowledge base text-only by default.
+
+# Local environment
+.DS_Store
+Thumbs.db
+
+# Office / archives / binaries
+*.doc
+*.docx
+*.xls
+*.xlsx
+*.ppt
+*.pptx
+*.pdf
+*.zip
+*.rar
+*.7z
+*.exe
+*.dll
+
+# Scripts and runtime caches
+*.cmd
+*.bat
+*.ps1
+*.py
+*.pyc
+__pycache__/
+
+# Large media and model assets
+*.png
+*.jpg
+*.jpeg
+*.webp
+*.gif
+*.mp4
+*.mov
+*.wav
+*.mp3
+*.safetensors
+*.ckpt
+
+# Private work areas
+private/
+drafts/
+raw/
+source/
+local/
+tmp/
+temp/
